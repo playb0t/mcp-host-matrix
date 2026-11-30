@@ -31,6 +31,8 @@ Seven selectors cover changes that sit beside the R01-R06 directions. Each one n
 
 For `IG07`, run the calls at the same time. Calls made one after another can pass while overlapping calls still mix. If a fix stops the mixing by making calls wait for each other, check that parallel and nested calls still work where the contract promises them. When an event carries nothing that ties it to a call, record its owner as unknown and do not assign it to the latest call.
 
+For `IG06`, distinguish a snapshot at readback from a claim about the number of committed effects. To confirm a historical count, verify coverage of the entire closed interval against an authoritative record for the declared scope. Count committed effects even if they were later removed and exclude attempts rolled back before commit. If closure or coverage is unproven, report the historical count as unknown.
+
 ### Worked examples
 
 Each selector below was applied to one open-source change. The links lead to the filed pull requests, which carry the code and the regression tests. A filed pull request is not a vendor acceptance, a merge or a release.
