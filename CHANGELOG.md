@@ -1,6 +1,8 @@
 # Changes
 
-## Unreleased
+## 1.8.0
+
+Two `IG06` examples use the official MCP SDK. [Ticket recovery](matrix/examples/ig06-ticket-recovery/README.md) checks a signed readback after a lost reply. [Closed ticket interval](matrix/examples/ig06-closed-interval/README.md) shows why a historical count depends on journal coverage even when the current ticket count is one.
 
 The [regression guide](matrix/REGRESSION.md#integration-state-selectors) specifies the evidence needed to count committed effects over a closed interval.
 

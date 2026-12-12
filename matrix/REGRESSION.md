@@ -44,7 +44,9 @@ Each selector below was applied to one open-source change. The links lead to the
 | `IG03` | A shared organization writer took the conversation identifier chosen by the browser. The change scopes it to a signed anonymous session. | [sanity-io/context 304](https://github.com/sanity-io/context/pull/304) |
 | `IG04`, `IG05` | An in-band stream error ended through the finish hooks without a failure marker. Request cancellation did not reach the model call or the pending connection. | [sanity-io/context 303](https://github.com/sanity-io/context/pull/303) |
 
-`IG06` has no worked example. The order of outgoing snapshot requests was observed; the backend outcome was not measured.
+Two local `IG06` examples use the official MCP SDK over stdio. [Ticket recovery](examples/ig06-ticket-recovery/README.md) follows a lost service reply after commit. A second client confirms that one ticket is visible for the assigned operation.
+
+[Closed ticket interval](examples/ig06-closed-interval/README.md) checks the committed creation count against a signed journal digest. All four snapshots show one ticket. A deleted duplicate disproves the count of one. A missing journal entry leaves it unknown. The single creation and the creation followed by a rolled-back attempt both pass. These results cover the local fixture only.
 
 `IG07` has no worked example.
 
